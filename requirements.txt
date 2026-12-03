@@ -3,7 +3,7 @@ boto3>=1.34.0             # The standard AWS SDK for Python (talks to Bedrock, S
 
 # --- LangChain & Orchestration ---
 langchain>=0.3.0          # The main framework for chaining prompts and logic
-langchain-core==1.2.4     # The core framework for chaining prompts and logic
+langchain-core==1.3.3     # The core framework for chaining prompts and logic
 langchain-aws>=0.2.0      # Specialized AWS integrations (optimized for Bedrock)
 langchain-community>=0.3.0 # needed for specific tools/utilities not in core
 llama-index>=0.10.0       # LlamaIndex - data framework for LLM applications
@@ -52,3 +52,5 @@ python-dotenv>=1.0.0      # For loading local environment variables during dev
 tiktoken>=0.7.0           # Token counting (useful for estimating costs before sending to Bedrock)
 aiohttp>=3.9.0            # Async HTTP client
 tenacity>=8.3.0           # Retry library for API calls
+langchain-classic>=1.0.7 # not directly required, pinned by Snyk to avoid a vulnerability
+langgraph-sdk>=0.4.4 # not directly required, pinned by Snyk to avoid a vulnerability
